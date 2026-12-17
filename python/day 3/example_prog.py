@@ -27,7 +27,7 @@ print("Eligible:", age>=18)
 # program 4 : Shopping discount
 
 price = float(input("Enter price:"))
-discount = float(input("Enter discount price"))
+discount = float(input("Enter discount price:"))
 
 final_price = price - (price * discount / 100)
 print(f"final_price{final_price}")

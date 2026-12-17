@@ -39,3 +39,41 @@ Discount = float(input("Enter the discount price:"))
 
 final_price = price * (price * Discount / 100)
 print("final_price :", final_price)
+
+
+
+# 6. Check whether a character exists in a user-entered word.
+word = input("Enter a word: ")
+character = input("Enter a character :")
+print(character in word)
+
+#7. Predict the output of 10 + 5 * 2 ** 2.
+"""Step-by-step:
+1. ** (Exponentiation) first:
+   2 ** 2 = 4
+2. * (Multiplication) next:
+   5 * 4 = 20
+3. + (Addition) last:
+   10 + 20 = 30"""
+   
+   
+#8. Use assignment operators to update a variable step by step.
+number = 10
+
+number += 5
+print(number)
+
+number -= 3
+print(number)
+
+number *= 2
+print(number)
+
+number /= 4
+print(number)
+
+number //= 2
+print(number)
+
+number **= 2
+print(number)

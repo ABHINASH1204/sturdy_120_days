@@ -639,3 +639,11 @@ student.setdefault("city", "Bhubaneswar")
 print(student)
 student.setdefault("age", 25)
 print(student["age"])
+
+"""  
+Method	        Purpose
+update()	    Add or update key-value pairs
+popitem()	    Remove last inserted pair
+setdefault()	Get a value or insert a missing key
+
+"""

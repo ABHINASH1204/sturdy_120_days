@@ -135,3 +135,6 @@ numbers = [
 
 print(numbers[1][0])
 print(numbers[2][1])
+
+#output 30
+    #   60

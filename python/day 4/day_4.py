@@ -136,3 +136,4 @@ print(f"my name is {name}. i am {age} year old.i am learning{course} programming
 #you can also format decimal numbers:
 price = 99.9845
 print(f"Price: {price:.2f}") 
+
